@@ -1,0 +1,9 @@
+title: About
+preset: page
+options:
+  template: about
+  delete: true
+  duplicate: true
+  changeSlug: true
+  changeStatus: true
+fields: {}

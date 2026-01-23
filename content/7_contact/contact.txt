@@ -1,0 +1,15 @@
+Title: Contact
+----
+HeroTitle: Contact Us
+----
+HeroText: Have questions or feedback? We'd love to hear from you.
+----
+InfoText: Learn more
+----
+ContactEmail: info@habereta.com
+----
+ContactTelegram: +41 78 700 07 42
+----
+ContactChannel: @habereta_com
+----
+OfficeHours: We typically respond to inquiries within 24-48 hours during business days.

@@ -1,0 +1,41 @@
+title: Contact
+preset: page
+options:
+  template: contact
+  delete: true
+  duplicate: true
+  changeSlug: true
+  changeStatus: true
+fields:
+  heroTitle:
+    label: Hero title
+    type: text
+    default: Contact Us
+  heroText:
+    label: Hero text
+    type: textarea
+    size: small
+    buttons: false
+    default: "Have questions or feedback? We'd love to hear from you."
+  infoText:
+    label: Info link text
+    type: text
+    default: "Learn more"
+  contactEmail:
+    label: Contact email
+    type: email
+    default: info@habereta.com
+  contactTelegram:
+    label: Telegram
+    type: text
+    default: "+41 78 700 07 42"
+  contactChannel:
+    label: Telegram channel
+    type: text
+    default: "@habereta_com"
+  officeHours:
+    label: Office hours note
+    type: textarea
+    size: small
+    buttons: false
+    default: "We typically respond to inquiries within 24-48 hours during business days."
