@@ -1,0 +1,50 @@
+title: Blog Post
+icon: document
+options:
+  changeSlug: true
+  changeStatus: true
+  changeTemplate: false
+  delete: true
+  duplicate: true
+  preview: true
+  update: true
+columns:
+  - width: 1/2
+    sections:
+      - headline: Content
+        type: fields
+        fields:
+          title:
+            label: Title
+            type: text
+            required: true
+          category:
+            label: Category
+            type: pages
+            multiple: false
+            max: 1
+            required: true
+            query: site.children.filterBy('template', 'category')
+            help: Choose which category this post belongs to; the post will be moved there automatically.
+          date:
+            label: Date
+            type: date
+            required: true
+            default: today
+          excerpt:
+            label: Excerpt
+            type: textarea
+            help: Short description shown in listings
+          text:
+            label: Content
+            type: textarea
+            required: true
+  # - width: 1/2
+  #   sections:
+  #     - headline: Metadata
+  #       type: fields
+  #       fields:
+  #         description:
+  #           label: Description
+  #           type: textarea
+  #           help: Meta description for SEO

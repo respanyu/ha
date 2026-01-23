@@ -1,5 +1,19 @@
 title: Site
 
 sections:
-  pages:
+  categories:
     type: pages
+    headline: Categories
+    templates: category
+    status: all
+    create:
+      - category
+    layout: list
+
+  posts:
+    type: pages
+    headline: All Posts
+    query: site.index.filterBy('template', 'blog-post')
+    layout: list
+    create: false
+    info: "{{ page.parent.title }} — {{ page.date.toDate('M j, Y') }}"

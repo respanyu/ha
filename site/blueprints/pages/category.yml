@@ -1,0 +1,42 @@
+title: Category
+icon: folder
+options:
+  changeSlug: true
+  changeStatus: true
+  changeTemplate: false
+  delete: true
+  duplicate: true
+  preview: true
+  update: true
+columns:
+  - width: 2/3
+    sections:
+      content:
+        headline: Content
+        type: fields
+        fields:
+          title:
+            label: Title
+            type: text
+            required: true
+          text:
+            label: Description
+            type: textarea
+      subcategories:
+        headline: Subcategories
+        type: pages
+        templates: category
+  - width: 1/3
+    sections:
+      meta:
+        headline: Metadata
+        type: fields
+        fields:
+          description:
+            label: Description
+            type: textarea
+            help: Meta description for SEO
+      posts:
+        headline: Posts
+        type: pages
+        templates: blog-post
